@@ -97,7 +97,7 @@ function DMXWeb() {
           req.body[step].options || {}
         );
       }
-      animation.add(old, 0);
+//      animation.add(old, 0);
       animation.run(universe);
       res.json({'success': true});
     } catch (e) {
